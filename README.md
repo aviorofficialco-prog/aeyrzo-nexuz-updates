@@ -1,6 +1,6 @@
-# WALFIO update feed
+# Aeyrzo Nexuz A3X update feed
 
-These files go in the **public** repository `aviorofficialco-prog/walfio-updates` (branch `main`).
+These files go in the **public** repository `aviorofficialco-prog/aeyrzo-nexuz-updates` (branch `main`).
 Nothing secret belongs there.
 
 ## extension-selectors.json — fix a site without a new release
@@ -9,7 +9,7 @@ text box, the send button or the reply:
 
 1. Find the new CSS selector (DevTools → right-click the element → Inspect).
 2. Add it under `providers.<id>` (ids: `gemini`, `chatgpt`, `grok`, `claude`, `arena`, `genspark`, `ashna`).
-3. Raise `revision` by 1 and commit to `walfio-updates`.
+3. Raise `revision` by 1 and commit to `aeyrzo-nexuz-updates`.
 
 Every installed extension picks it up within 30 minutes (or on Chrome restart). No reinstall.
 
@@ -28,7 +28,7 @@ Example:
 ```
 
 ## App updates
-`npm run release:win` in `desktop-app` (with a `GH_TOKEN` that can write to `walfio-updates`)
+`npm run release:win` in `desktop-app` (with a `GH_TOKEN` that can write to `aeyrzo-nexuz-updates`)
 builds the installer and uploads it, with `latest.yml`, as a GitHub Release there. Installed apps
 check at start-up and every 4 hours, download in the background and offer **Restart to update**.
 Raise `version` in `desktop-app/package.json` before each release.
